@@ -1,0 +1,27 @@
+@charset "utf-8";
+
+body {
+	background-color: wheat;
+}
+
+img.circle-photo {
+	width: 300px;
+	height: 300px;
+	border-radius: 50%;
+	object-fit: cover;
+	display: block;
+	margin: 0 auto;
+}
+
+img.circle-photo:hover {
+	border: dotted 5px green;
+	border-radius: 50%;
+}
+
+h1 {
+	text-decoration: underline solid 5px black;
+	color: saddlebrown;
+	letter-spacing: -1px;
+	word-spacing: 3px;
+	text-shadow: 2px 2px 4px black;
+}
